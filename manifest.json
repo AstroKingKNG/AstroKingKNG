@@ -1,0 +1,15 @@
+{
+  "name": "AstroKingAI",
+  "short_name": "AstroKingAI",
+  "description": "Ajans için kişisel yapay zeka iş asistanı",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#050810",
+  "theme_color": "#050810",
+  "icons": [
+    { "src": "logo.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "logo.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
